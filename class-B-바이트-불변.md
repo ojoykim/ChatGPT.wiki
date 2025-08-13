@@ -1,4 +1,8 @@
-/ api_table.c
+
+
+
+‘’‘
+ api_table.c
 #include <stddef.h>
 #include <string.h>
 #include <stdio.h>
@@ -14,3 +18,7 @@ struct api_table {
 };
 
 __attribute__((section("API_TABLE")))
+
+
+‘’‘
+
